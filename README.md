@@ -18,6 +18,11 @@
 <img src="https://img.shields.io/badge/Projects-21-0ea5e9?style=for-the-badge&logo=github" alt="Projects" />
 </a>
 
+<br />
+<a href="https://m8ven.ai/mcp/shivainfinity12-math-mcp-server-9sp329?s=readme">
+<img src="https://m8ven.ai/badge/mcp/shivainfinity12-math-mcp-server-9sp329?v=bc5e8b8aa0f2d898bc8d5ce764010472" alt="Math MCP Server — M8ven Score" />
+</a>
+
 </div>
 
 ---
